@@ -2,7 +2,7 @@
 
 Client Android (HP/TV) buat Hermes Agent. Agent aslinya jalan di server/Termux/VPS; APK ini client-nya.
 
-## Fitur v1.3
+## Fitur v1.4
 - 💬 Chat ke provider OpenAI-compatible (OpenRouter / Nous Portal / Custom endpoint + API key + model)
 - 🧠 Memory & riwayat chat lokal (memory dikirim sebagai konteks)
 - 🛠 Skills & Tools list dengan toggle aktif/nonaktif
@@ -29,3 +29,8 @@ Build: `./build.sh` (Kotlin + aapt2/d8/apksigner, keystore lokal tidak dipublika
 - File teks (txt/md/csv/json/log/kode) & .docx: isinya ikut dikirim buat diteliti Hermes (maks 30000 karakter)
 - Gambar: dikirim base64 (resize maks 1280px) sebagai vision — butuh model yang mendukung gambar
 - PDF/.doc: belum dibaca langsung, Hermes dikasih catatan buat minta screenshot/teks/.docx
+
+### v1.4
+- 🔓 Setting centang akses root (opsional, HP sendiri yang sudah di-root): dialog peringatan risiko, minta izin `su`, status root ditampilkan
+- 📱 Baca info HP + daftar file read-only (model/Android/fingerprint/storage, isi /sdcard & Download terbatas) jadi snapshot lokal
+- Centang terpisah buat menyertakan snapshot sebagai konteks chat Hermes (default mati, maks 4000 karakter)
