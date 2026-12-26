@@ -2,7 +2,7 @@
 
 Client Android (HP/TV) buat Hermes Agent. Agent aslinya jalan di server/Termux/VPS; APK ini client-nya.
 
-## Fitur v1.0
+## Fitur v1.1
 - 💬 Chat ke provider OpenAI-compatible (OpenRouter / Nous Portal / Custom endpoint + API key + model)
 - 🧠 Memory & riwayat chat lokal (memory dikirim sebagai konteks)
 - 🛠 Skills & Tools list dengan toggle aktif/nonaktif
@@ -12,3 +12,9 @@ Client Android (HP/TV) buat Hermes Agent. Agent aslinya jalan di server/Termux/V
 
 Package `id.mangawi.hermesai`, minSdk 24, targetSdk 34.
 Build: `./build.sh` (Kotlin + aapt2/d8/apksigner, keystore lokal tidak dipublikasikan).
+
+### v1.1
+- Tombol ☕ Saweria (header + Setting) dan dialog dukungan sekali per versi ke https://saweria.co/mangawi
+- Avatar lingkaran Hermes 🪽 di samping bubble asisten, avatar user 🧑, indikator "Hermes lagi ngetik •••"
+- Avatar animasi ala Muse: bobbing + pulse + kedip (✨) saat Hermes lagi mikir/ngetik; avatar header bergerak lembut
+- Peringatan update: cek GitHub Releases saat dibuka, dialog minta update kalau ada versi baru
