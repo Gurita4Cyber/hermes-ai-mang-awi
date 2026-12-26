@@ -2,7 +2,7 @@
 
 Client Android (HP/TV) buat Hermes Agent. Agent aslinya jalan di server/Termux/VPS; APK ini client-nya.
 
-## Fitur v1.1
+## Fitur v1.2
 - 💬 Chat ke provider OpenAI-compatible (OpenRouter / Nous Portal / Custom endpoint + API key + model)
 - 🧠 Memory & riwayat chat lokal (memory dikirim sebagai konteks)
 - 🛠 Skills & Tools list dengan toggle aktif/nonaktif
@@ -18,3 +18,8 @@ Build: `./build.sh` (Kotlin + aapt2/d8/apksigner, keystore lokal tidak dipublika
 - Avatar lingkaran Hermes 🪽 di samping bubble asisten, avatar user 🧑, indikator "Hermes lagi ngetik •••"
 - Avatar animasi ala Muse: bobbing + pulse + kedip (✨) saat Hermes lagi mikir/ngetik; avatar header bergerak lembut
 - Peringatan update: cek GitHub Releases saat dibuka, dialog minta update kalau ada versi baru
+
+### v1.2
+- Setelah isi URL + API key: tombol "🔍 Ambil Daftar Model" fetch `GET {baseUrl}/models`, daftar tersimpan lokal
+- Picker model dengan pencarian di Setting (✅ tanda model aktif)
+- Selector model di header Chat (🤖 nama model ▾) + tombol 🔄 ambil ulang daftar; pilihan tersimpan dan langsung dipakai chat
